@@ -1,0 +1,5 @@
+{
+  "name": "今日色 - 每日色彩抽籤與紀錄",
+  "description": "每日抽取幸運色調色盤，記錄生活中的色彩瞬間。",
+  "requestFramePermissions": ["camera"]
+}
